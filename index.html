@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#ffffff"><title>Конструктор вывесок | URAL3D МЕДИА</title><link rel="stylesheet" href="./style.css"></head>
+<body>
+<header class="topbar"><a class="brand" href="./" aria-label="URAL3D МЕДИА"><b>URAL<span>3D</span></b><small>МЕДИА</small></a><span class="divider"></span><div class="brand-title">Конструктор вывесок</div><nav><a class="secondary demo-staff" href="./staff.html">Кабинет сотрудников</a><button id="help" class="secondary"><span class="symbol">?</span> <span>Помогите выбрать</span></button><button id="save" class="secondary">Сохранить</button><button id="full" class="square" title="На весь экран" aria-label="На весь экран">⛶</button></nav></header>
+<main class="wrap">
+<div class="studio">
+<section class="settings">
+<div class="panel-title"><h1>Создайте свою вывеску</h1><p>Выберите конструкцию и настройте её под себя.</p></div>
+<div class="settings-scroll" id="settings">
+<label class="section-title">Тип конструкции <button class="hint" data-tip="types" aria-label="В чем разница">?</button></label>
+<div class="types" id="types"></div>
+<div id="fields"></div>
+</div>
+<div class="action"><div id="status" role="status">Демо · условные тарифы</div><button class="primary" id="calculate">Рассчитать стоимость</button></div>
+</section>
+<section class="visual">
+<div class="visual-top"><div><div class="caption">ПРИМЕРКА НА ФАСАДЕ</div><h2 id="visualTitle">Объёмные буквы</h2></div><div class="visual-actions"><label class="facade-choice" id="facadeChoice"><span>Фасад</span><select id="facadeSelect" aria-label="Выбор фасада"><option value="auto">Автоматически</option><option value="retail">Магазин / салон</option><option value="cafe">Кафе</option><option value="office">Офис / клиника</option></select></label><div class="segmented" id="light"><button data-night="0" class="active">☀ День</button><button data-night="1">☾ Ночь</button></div></div></div>
+<div class="stage">
+<div class="scene" id="scene"><canvas id="canvas" width="1200" height="800" aria-label="Интерактивный предпросмотр вывески"></canvas><div class="scene-overlay"><span id="modeLabel">Фасад · примерка</span><button class="square" id="zoom" title="Приблизить вывеску" aria-label="Приблизить вывеску">＋</button></div><div class="size-note" id="sizeNote"></div></div>
+<div class="viewbar"><div class="segmented"><button id="facade" class="active">На фасаде</button><button id="detail">Крупным планом</button></div><div class="rotation" id="rotation" hidden><button id="rotateLeft" title="Повернуть влево" aria-label="Повернуть влево">↶</button><button id="rotateReset" title="Вид спереди">0°</button><button id="rotateRight" title="Повернуть вправо" aria-label="Повернуть вправо">↷</button><span id="angleLabel">30°</span></div><span id="previewNote">Визуализация ориентировочная</span></div>
+</div>
+<div class="choose"><div class="choose-top"><div class="compare-heading"><h3 id="compareTitle">Сравните варианты</h3><span id="compareText">Нажмите на образец, чтобы примерить вариант.</span></div><div class="compare-tabs" id="compareTabs" aria-label="Выбор сравнения"><button id="tabLight" class="active" aria-pressed="true"><span>☀</span> Подсветка</button><button id="tabBase" aria-pressed="false"><span>▣</span> Крепление</button></div></div><div class="samples" id="samples"></div></div>
+</section>
+</div>
+<section class="knowledge" id="faq"><div><span class="caption">СПРАВОЧНИК</span><h2>Первый раз заказываете вывеску?</h2><p>Разобрались в основных терминах и собрали ответы на частые вопросы.</p></div><div class="faq-list" id="questions"></div></section>
+<footer><span>URAL3D МЕДИА · Студия вывесок</span><span>Эскиз и предварительный расчёт. Итоговое предложение после проверки.</span></footer>
+</main>
+<dialog id="dialog"><div id="dialogContent"></div></dialog><div class="toast" id="toast" role="status"></div>
+<script src="./demo.js" defer></script><script src="./app.js" defer></script></body></html>
