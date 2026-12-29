@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: ural3d-sign-studio
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: ural3d-test-db
+          property: connectionString
+databases:
+  - name: ural3d-test-db
+    plan: free
+    ipAllowList: []
